@@ -1,3 +1,11 @@
 
 ![puzzle3_A](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/fe2656b6-b0ae-490d-ab7d-5d259954f8e2)
 ![puzzle3_B](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/90da84b6-0b5f-4716-9a2a-31932acc30fc)
+![puzzle3_C](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/8a3e7dff-5b81-4383-9d7b-3c34d46d6429)
+![puzzle3_D](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/946e9c41-3c4a-4764-85e8-2087db128ff2)
+![puzzle3_E](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/303ad325-a4f8-455e-8b55-73af30b38701)
+![puzzle3_F](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/7a90c677-7b78-42b8-ad00-5a12823bb982)
+![puzzle3_G](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/ec9c8737-6339-4d1d-b94c-500eee542b09)
+![puzzle3_H](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/e36b7b30-5ce5-4e8f-809c-47e4965d84b6)
+![puzzle3_I](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/9918c860-e673-4742-a766-86c48085c9d6)
+![puzzle3_J](https://github.com/ColtonFry/Flexbox-CSS/assets/157807270/32a6d63d-38a9-4a6e-9f4c-457bdc706f17)
